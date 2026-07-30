@@ -1,0 +1,1 @@
+Coloque a imagem do corretor em img/senhor.png
